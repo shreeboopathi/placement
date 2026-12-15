@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM getElementById Example</title>
+</head>
+<body>
+
+
+<h1 id = "hi"> Shree</h1>
+<h2 class = "text" id = "first"> Hello world</h2>
+<script>
+  let element = document.getElementById('first');
+  let val = element.getAttribute('class');
+
+  let elem = document.getElementById('hi');
+  elem.style.backgroundColor = 'pink';
+  console.log(elem);
+  console.log(val);
+</script>
+
+  
+
+</body>
+
+</html>
